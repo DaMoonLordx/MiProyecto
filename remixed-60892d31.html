@@ -1,0 +1,906 @@
+        <section class="content-section">
+            <h2>🚀 Ventajas Competitivas</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h4>💡 Innovación Tecnológica</h4>
+                    <p>Uso de las tecnologías más modernas de Android para una experiencia fluida y actualizada</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>🎯 Enfoque en UX</h4>
+                    <p>Diseño centrado en el usuario que prioriza la facilidad de uso y la navegación intuitiva</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>⚡ Rapidez</h4>
+                    <p>Reducción significativa del tiempo necesario para encontrar y agendar tutorías</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>🔒 Seguridad</h4>
+                    <p>Sistema de autenticación robusto con opciones de acceso mediante Google</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>📈 Impacto Esperado</h2>
+            <p>
+                EduConnect tiene el potencial de transformar significativamente el panorama educativo al:
+            </p>
+            <div class="highlight">
+                <h3>Para Estudiantes</h3>
+                <p>Acceso rápido a educación de calidad, mejora del rendimiento académico, mayor flexibilidad en horarios de estudio y ahorro de tiempo en la búsqueda de tutores calificados.</p>
+            </div>
+            <div class="highlight">
+                <h3>Para Tutores</h3>
+                <p>Ampliación de la base de estudiantes, mejor organización de su agenda, visibilidad de su perfil profesional y la posibilidad de construir una reputación basada en calificaciones reales.</p>
+            </div>
+            <div class="highlight">
+                <h3>Para el Sistema Educativo</h3>
+                <p>Democratización del acceso a tutorías, fomento de la educación personalizada, creación de un ecosistema educativo digital y mejora en la trazabilidad del progreso académico.</p>
+            </div>
+        </section>
+    </div><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect - Plataforma de Tutorías</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 4em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.5em;
+            opacity: 0.95;
+        }
+
+        .content-section {
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            margin: 30px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            border-bottom: 4px solid #764ba2;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.8em;
+            margin: 30px 0 15px 0;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .feature-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        .feature-card h4 {
+            color: #667eea;
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .objectives-list {
+            background: linear-gradient(135deg, #667eea10 0%, #764ba210 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .objectives-list li {
+            font-size: 1.1em;
+            margin: 15px 0;
+            padding-left: 10px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .tech-badge {
+            background: #667eea;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.05em;
+            box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #667eea30 0%, #764ba230 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 5px solid #764ba2;
+        }
+
+        /* Estilos para los mockups de pantallas */
+        .screens-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin: 40px 0;
+        }
+
+        .phone-mockup {
+            background: #1a1a1a;
+            border-radius: 40px;
+            padding: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            margin: 0 auto;
+            max-width: 380px;
+        }
+
+        .phone-screen {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            min-height: 700px;
+            position: relative;
+        }
+
+        .screen-header {
+            background: #667eea;
+            color: white;
+            padding: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .screen-content {
+            padding: 20px;
+        }
+
+        .screen-title {
+            font-size: 2em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 1em;
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 15px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+
+        .btn-secondary {
+            width: 100%;
+            padding: 15px;
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+
+        .user-type-selector {
+            display: flex;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .user-type-btn {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .user-type-btn.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .user-type-btn.inactive {
+            background: #e0e0e0;
+            color: #666;
+        }
+
+        .menu-card {
+            padding: 30px;
+            margin: 15px 0;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .menu-card.primary {
+            background: #d4deff;
+            color: #667eea;
+        }
+
+        .menu-card.secondary {
+            background: #ffe4d4;
+            color: #ff7043;
+        }
+
+        .menu-card.tertiary {
+            background: #d4f4ff;
+            color: #0288d1;
+        }
+
+        .tutor-card {
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+
+        .tutor-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .tutor-name {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .tutor-subject {
+            color: #667eea;
+            font-size: 1em;
+        }
+
+        .tutor-rating {
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
+        .tutor-details {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #667eea;
+            border-radius: 10px;
+            font-size: 1em;
+            margin-bottom: 20px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #666;
+        }
+
+        .info-value {
+            color: #333;
+        }
+
+        .session-card {
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .session-info {
+            flex: 1;
+        }
+
+        .session-tutor {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #333;
+        }
+
+        .session-subject {
+            color: #667eea;
+            font-size: 0.95em;
+        }
+
+        .session-datetime {
+            color: #999;
+            font-size: 0.85em;
+        }
+
+        .session-status {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+
+        .session-status.upcoming {
+            background: #d4deff;
+            color: #667eea;
+        }
+
+        .session-status.completed {
+            background: #e0e0e0;
+            color: #666;
+        }
+
+        .chat-message {
+            margin: 10px 0;
+            display: flex;
+        }
+
+        .chat-message.own {
+            justify-content: flex-end;
+        }
+
+        .message-bubble {
+            max-width: 75%;
+            padding: 12px 16px;
+            border-radius: 15px;
+        }
+
+        .message-bubble.own {
+            background: #d4deff;
+            color: #333;
+        }
+
+        .message-bubble.other {
+            background: #f0f0f0;
+            color: #333;
+        }
+
+        .message-text {
+            font-size: 0.95em;
+        }
+
+        .message-time {
+            font-size: 0.75em;
+            color: #999;
+            margin-top: 4px;
+        }
+
+        .chat-input-area {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 15px;
+            background: white;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            gap: 10px;
+        }
+
+        .chat-input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 25px;
+            font-size: 0.95em;
+        }
+
+        .send-btn {
+            padding: 12px 24px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .back-btn {
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: none;
+            font-weight: bold;
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+
+        .profile-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+
+        .profile-name {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .profile-subject {
+            font-size: 1.2em;
+            color: #667eea;
+            margin: 5px 0;
+        }
+
+        .profile-rating {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .section-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #333;
+            margin: 25px 0 15px 0;
+        }
+
+        .schedule-item {
+            padding: 8px 0;
+            color: #666;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5em;
+            }
+            
+            .content-section {
+                padding: 30px 20px;
+            }
+            
+            h2 {
+                font-size: 2em;
+            }
+
+            .screens-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📚 EduConnect</h1>
+            <p>Plataforma móvil de conexión entre estudiantes y tutores</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="content-section">
+            <h2>📱 Descripción del Programa</h2>
+            <p>
+                <strong>EduConnect</strong> es una aplicación móvil innovadora desarrollada en Android Studio con Jetpack Compose que revoluciona la forma en que estudiantes y tutores se conectan. La plataforma ofrece un ecosistema completo para facilitar el aprendizaje personalizado, permitiendo a los estudiantes encontrar tutores calificados según sus necesidades específicas y a los tutores ampliar su alcance educativo.
+            </p>
+            <p>
+                La aplicación integra funcionalidades modernas como búsqueda inteligente de tutores, sistema de calificaciones, gestión de agenda, chat en tiempo real y múltiples modalidades de enseñanza (presencial, online e híbrida). Todo esto en una interfaz intuitiva y moderna que prioriza la experiencia del usuario.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>🎯 Objetivos del Proyecto</h2>
+            <div class="objectives-list">
+                <ul>
+                    <li><strong>Facilitar el acceso a educación personalizada:</strong> Permitir que cualquier estudiante encuentre tutores especializados en diferentes materias de forma rápida y sencilla.</li>
+                    <li><strong>Crear un ecosistema educativo digital:</strong> Integrar en una sola plataforma todas las herramientas necesarias para la gestión de tutorías (búsqueda, agendamiento, comunicación y seguimiento).</li>
+                    <li><strong>Democratizar la educación:</strong> Ofrecer opciones de tutoría presencial y online para adaptarse a diferentes necesidades y presupuestos.</li>
+                    <li><strong>Mejorar la organización académica:</strong> Proporcionar herramientas de gestión de agenda para estudiantes y tutores.</li>
+                    <li><strong>Fomentar la transparencia:</strong> Implementar un sistema de calificaciones y reseñas que garantice la calidad del servicio educativo.</li>
+                    <li><strong>Optimizar el tiempo:</strong> Reducir el tiempo invertido en buscar y coordinar sesiones de tutoría mediante una plataforma centralizada.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>⭐ Características Principales</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h4>✨ Interfaz Moderna</h4>
+                    <p>Desarrollada con las últimas tecnologías de Android (Jetpack Compose)</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>🎯 Todo en Uno</h4>
+                    <p>Búsqueda, agendamiento, comunicación y seguimiento en una sola app</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>🔄 Flexibilidad</h4>
+                    <p>Múltiples modalidades de enseñanza adaptadas a cada necesidad</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>💎 Transparencia</h4>
+                    <p>Sistema de calificaciones y precios visibles desde el primer momento</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h2>EduConnect</h2>
+            <p>Conectando estudiantes con el conocimiento</p>
+            <p style="margin-top: 20px; opacity: 0.8;">© 2024 EduConnect - Aplicación Desarrollada en Android Studio con Kotlin y Jetpack Compose</p>
+        </div>
+    </footer>
+</body>
+</html>>🔐 Sistema de Autenticación</h4>
+                    <p>Login dual para estudiantes y tutores con opción de acceso mediante Google para mayor comodidad y seguridad.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>🔍 Búsqueda Inteligente</h4>
+                    <p>Filtrado avanzado de tutores por materia, nombre, precio, modalidad y ubicación con resultados en tiempo real.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>📊 Sistema de Calificaciones</h4>
+                    <p>Calificaciones con estrellas que permiten a los estudiantes tomar decisiones informadas basadas en experiencias previas.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>💰 Transparencia de Precios</h4>
+                    <p>Visualización clara del costo por hora de cada tutor, facilitando la planificación del presupuesto educativo.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>🌐 Múltiples Modalidades</h4>
+                    <p>Opciones de tutoría presencial, online o híbrida para adaptarse a las preferencias de cada usuario.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>📅 Gestión de Agenda</h4>
+                    <p>Calendario integrado con visualización de sesiones próximas y completadas, incluyendo detalles de fecha, hora y tutor.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>💬 Chat Integrado</h4>
+                    <p>Sistema de mensajería en tiempo real para comunicación directa entre estudiantes y tutores.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>👤 Perfiles Detallados</h4>
+                    <p>Información completa de cada tutor incluyendo experiencia, horarios disponibles, ubicación y especialidades.</p>
+                </div>
+            </div>
+
+            <div class="highlight">
+                <h3>🛠️ Tecnologías Utilizadas</h3>
+                <div class="tech-stack">
+                    <span class="tech-badge">Kotlin</span>
+                    <span class="tech-badge">Jetpack Compose</span>
+                    <span class="tech-badge">Material Design 3</span>
+                    <span class="tech-badge">Android Studio</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>📲 Pantallas de la Aplicación</h2>
+            
+            <div class="screens-gallery">
+                <!-- Pantalla 1: Login -->
+                <div>
+                    <h3 style="text-align: center; margin-bottom: 20px;">1. Pantalla de Login</h3>
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="screen-content" style="display: flex; flex-direction: column; justify-content: center; min-height: 700px;">
+                                <div style="text-align: center; margin-bottom: 40px;">
+                                    <div class="screen-title" style="font-size: 3em;">EduConnect</div>
+                                    <div style="font-size: 1.5em; font-weight: 600; color: #333; margin-top: 20px;">Inicia sesión</div>
+                                </div>
+                                
+                                <div class="user-type-selector">
+                                    <div class="user-type-btn active">Estudiante</div>
+                                    <div class="user-type-btn inactive">Tutor</div>
+                                </div>
+                                
+                                <input type="text" class="input-field" placeholder="Email" value="">
+                                <input type="password" class="input-field" placeholder="Contraseña" value="">
+                                
+                                <button class="btn-primary">Iniciar sesión</button>
+                                <button class="btn-secondary">Continuar con Google</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pantalla 2: Menú -->
+                <div>
+                    <h3 style="text-align: center; margin-bottom: 20px;">2. Menú Principal</h3>
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="screen-content">
+                                <h2 style="font-size: 2em; margin-bottom: 30px;">Bienvenido, Juan</h2>
+                                <p style="font-size: 1.2em; font-weight: bold; margin-bottom: 20px;">Acceso rápido</p>
+                                
+                                <div class="menu-card primary">
+                                    Buscar Tutores
+                                </div>
+                                
+                                <div class="menu-card secondary">
+                                    Mi Agenda
+                                </div>
+                                
+                                <div class="menu-card tertiary">
+                                    Chat
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pantalla 3: Lista de Tutores -->
+                <div>
+                    <h3 style="text-align: center; margin-bottom: 20px;">3. Buscar Tutores</h3>
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="screen-content">
+                                <h2 style="font-size: 2em; margin-bottom: 15px;">Buscar Tutores</h2>
+                                
+                                <input type="text" class="search-box" placeholder="Buscar por nombre o materia...">
+                                
+                                <p style="color: #999; font-size: 0.9em; margin-bottom: 15px;">5 tutores encontrados</p>
+                                
+                                <div class="tutor-card">
+                                    <div class="tutor-header">
+                                        <div>
+                                            <div class="tutor-name">Carlos Mendez</div>
+                                            <div class="tutor-subject">Matemáticas</div>
+                                        </div>
+                                        <div class="tutor-rating">⭐ 4.8</div>
+                                    </div>
+                                    <div class="tutor-details">
+                                        <span>$15.0/hr</span>
+                                        <span>Online</span>
+                                        <span>5 años</span>
+                                    </div>
+                                    <button class="btn-primary" style="margin-top: 10px; padding: 10px;">Ver perfil</button>
+                                </div>
+                                
+                                <div class="tutor-card">
+                                    <div class="tutor-header">
+                                        <div>
+                                            <div class="tutor-name">Laura García</div>
+                                            <div class="tutor-subject">Programación</div>
+                                        </div>
+                                        <div class="tutor-rating">⭐ 4.9</div>
+                                    </div>
+                                    <div class="tutor-details">
+                                        <span>$20.0/hr</span>
+                                        <span>Presencial</span>
+                                        <span>7 años</span>
+                                    </div>
+                                    <button class="btn-primary" style="margin-top: 10px; padding: 10px;">Ver perfil</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pantalla 4: Perfil del Tutor -->
+                <div>
+                    <h3 style="text-align: center; margin-bottom: 20px;">4. Perfil del Tutor</h3>
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="screen-content">
+                                <button class="back-btn">← Volver</button>
+                                
+                                <div class="profile-card">
+                                    <div class="profile-name">Carlos Mendez</div>
+                                    <div class="profile-subject">Matemáticas</div>
+                                    <div class="profile-rating">⭐ 4.8 • 5 años experiencia</div>
+                                </div>
+                                
+                                <div class="section-title">Información</div>
+                                <div class="info-row">
+                                    <span class="info-label">Precio</span>
+                                    <span class="info-value">$15.0/hora</span>
+                                </div>
+                                <div class="info-row">
+                                    <span class="info-label">Modalidad</span>
+                                    <span class="info-value">Online</span>
+                                </div>
+                                <div class="info-row">
+                                    <span class="info-label">Ubicación</span>
+                                    <span class="info-value">CDMX</span>
+                                </div>
+                                <div class="info-row">
+                                    <span class="info-label">Experiencia</span>
+                                    <span class="info-value">5 años</span>
+                                </div>
+                                
+                                <div class="section-title">Horarios disponibles</div>
+                                <div class="schedule-item">• Lunes a Viernes: 16:00 - 21:00</div>
+                                <div class="schedule-item">• Sábados: 10:00 - 14:00</div>
+                                
+                                <button class="btn-primary" style="margin-top: 30px;">Agendar clase</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pantalla 5: Agenda -->
+                <div>
+                    <h3 style="text-align: center; margin-bottom: 20px;">5. Mi Agenda</h3>
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="screen-content">
+                                <h2 style="font-size: 2em; margin-bottom: 20px;">Mi Agenda</h2>
+                                
+                                <div class="session-card">
+                                    <div class="session-info">
+                                        <div class="session-tutor">Carlos Mendez</div>
+                                        <div class="session-subject">Matemáticas</div>
+                                        <div class="session-datetime">15 Oct - 16:00</div>
+                                    </div>
+                                    <div class="session-status upcoming">Próxima</div>
+                                </div>
+                                
+                                <div class="session-card">
+                                    <div class="session-info">
+                                        <div class="session-tutor">Laura García</div>
+                                        <div class="session-subject">Programación</div>
+                                        <div class="session-datetime">16 Oct - 17:30</div>
+                                    </div>
+                                    <div class="session-status upcoming">Próxima</div>
+                                </div>
+                                
+                                <div class="session-card">
+                                    <div class="session-info">
+                                        <div class="session-tutor">Juan López</div>
+                                        <div class="session-subject">Inglés</div>
+                                        <div class="session-datetime">10 Oct - 18:00</div>
+                                    </div>
+                                    <div class="session-status completed">Completada</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pantalla 6: Chat -->
+                <div>
+                    <h3 style="text-align: center; margin-bottom: 20px;">6. Chat</h3>
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="screen-content" style="padding-bottom: 80px;">
+                                <h2 style="font-size: 1.3em; margin-bottom: 20px;">Chat con Carlos Mendez</h2>
+                                
+                                <div class="chat-message">
+                                    <div class="message-bubble other">
+                                        <div class="message-text">Hola, ¿cómo estás?</div>
+                                        <div class="message-time">10:30</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="chat-message own">
+                                    <div class="message-bubble own">
+                                        <div class="message-text">Bien, tengo dudas sobre derivadas</div>
+                                        <div class="message-time">10:32</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="chat-message">
+                                    <div class="message-bubble other">
+                                        <div class="message-text">Claro, te explico con ejemplos</div>
+                                        <div class="message-time">10:33</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="chat-message own">
+                                    <div class="message-bubble own">
+                                        <div class="message-text">Gracias!</div>
+                                        <div class="message-time">10:35</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="chat-input-area">
+                                    <input type="text" class="chat-input" placeholder="Escribe un mensaje...">
+                                    <button class="send-btn">Enviar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
